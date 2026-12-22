@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metadados experimentais da PoC",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "resource",
+    "view",
+    "viewType",
+    "fields"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "poc-1"
+    },
+    "resource": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+    },
+    "view": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+    },
+    "viewType": {
+      "const": "form"
+    },
+    "title": {
+      "$ref": "#/$defs/label"
+    },
+    "fields": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "$ref": "#/$defs/field"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "label": {
+      "type": "object",
+      "required": [
+        "key",
+        "defaultValue"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "defaultValue": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "field": {
+      "type": "object",
+      "required": [
+        "name",
+        "type",
+        "component",
+        "label"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+        },
+        "type": {
+          "enum": [
+            "string",
+            "boolean",
+            "decimal"
+          ]
+        },
+        "component": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "label": {
+          "$ref": "#/$defs/label"
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "nullable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

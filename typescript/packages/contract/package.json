@@ -1,0 +1,13 @@
+{
+  "name": "@genesis-local/contract",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./dist/metadata-decoder.js",
+  "dependencies": {
+    "ajv": "8.20.0"
+  },
+  "peerDependencies": {
+    "@genesis-local/core": "0.0.0"
+  }
+}

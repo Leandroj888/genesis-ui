@@ -1,0 +1,10 @@
+import { createRoot } from 'react-dom/client';
+import { createMetadataClient } from '@genesis-local/core';
+import { createMetadataDecoder } from '@genesis-local/contract';
+import metadataSchema from '../../../contracts/poc-3/metadata.schema.json';
+import catalogSchema from '../../../contracts/poc-3/catalog.schema.json';
+import { App } from './app.js';
+import 'antd/dist/antd.css';
+import './style.css';
+const client=createMetadataClient((url,init)=>fetch(url,init),createMetadataDecoder(metadataSchema,catalogSchema));
+createRoot(document.getElementById('root')!).render(<App load={signal=>client.view('customer','form',signal)}/>);

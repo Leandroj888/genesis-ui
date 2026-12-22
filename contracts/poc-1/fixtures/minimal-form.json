@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "poc-1",
+  "resource": "customer",
+  "view": "registration",
+  "viewType": "form",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string",
+      "component": "text",
+      "label": {
+        "key": "customer.name.label",
+        "defaultValue": "Nome"
+      },
+      "required": true
+    }
+  ]
+}

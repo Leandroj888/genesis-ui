@@ -1,0 +1,23 @@
+{
+  "name": "genesis-monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix typescript run build --",
+    "test": "npm --prefix typescript run test --",
+    "mutation": "npm --prefix typescript run mutation --",
+    "lint": "npm --prefix typescript run lint --",
+    "architecture": "npm --prefix typescript run architecture --",
+    "contracts": "npm --prefix typescript run contracts --",
+    "verify": "npm --prefix typescript run verify --",
+    "audit": "npm --prefix typescript run audit --",
+    "dependencies": "npm --prefix typescript run dependencies --",
+    "verify:reports": "npm --prefix typescript run verify:reports --",
+    "e2e": "npm --prefix typescript run e2e --",
+    "setup": "npm --prefix typescript ci --ignore-scripts && npm --prefix typescript run prepare:paths",
+    "quality": "sh tools/quality/verify.sh",
+    "prove:gates": "python3 tools/quality/verify-gates.py",
+    "audit:java": "node tools/security/java-audit.mjs",
+    "demo": "java -jar examples/rest-demo/target/genesis-rest-demo-0.0.0-SNAPSHOT.jar --server.address=127.0.0.1 --spring.web.resources.static-locations=file:./examples/visual-demo/dist/"
+  }
+}

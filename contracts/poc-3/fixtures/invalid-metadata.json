@@ -1,0 +1,3726 @@
+[
+  {
+    "schemaVersion": "poc-1"
+  },
+  {
+    "schemaVersion": "poc-3"
+  },
+  null,
+  {},
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "number",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        },
+        "options": []
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": null
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          },
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": null,
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      }
+    ],
+    "javaClass": "private.Secret"
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "boolean",
+        "valueEncoding": "boolean",
+        "component": "boolean",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "integer",
+        "valueEncoding": "integer-string",
+        "component": "number",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "decimal",
+        "valueEncoding": "decimal-string",
+        "component": "number",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "date",
+        "valueEncoding": "iso-date",
+        "component": "date",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "time",
+        "valueEncoding": "iso-time",
+        "component": "time",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "datetime",
+        "valueEncoding": "iso-datetime",
+        "component": "datetime",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": false,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        },
+        "options": [
+          {
+            "value": "ACTIVE",
+            "label": {
+              "key": "enum.types.value7.ACTIVE",
+              "defaultValue": "ACTIVE"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      },
+      {
+        "name": "value1",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value1.label",
+          "defaultValue": "value1"
+        }
+      },
+      {
+        "name": "value2",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value2.label",
+          "defaultValue": "value2"
+        }
+      },
+      {
+        "name": "value3",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value3.label",
+          "defaultValue": "value3"
+        }
+      },
+      {
+        "name": "value4",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value4.label",
+          "defaultValue": "value4"
+        }
+      },
+      {
+        "name": "value5",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value5.label",
+          "defaultValue": "value5"
+        }
+      },
+      {
+        "name": "value6",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value6.label",
+          "defaultValue": "value6"
+        }
+      },
+      {
+        "name": "value7",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value7.label",
+          "defaultValue": "value7"
+        }
+      },
+      {
+        "name": "value8",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value8.label",
+          "defaultValue": "value8"
+        }
+      },
+      {
+        "name": "value9",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value9.label",
+          "defaultValue": "value9"
+        }
+      },
+      {
+        "name": "value10",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value10.label",
+          "defaultValue": "value10"
+        }
+      },
+      {
+        "name": "value11",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value11.label",
+          "defaultValue": "value11"
+        }
+      },
+      {
+        "name": "value12",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value12.label",
+          "defaultValue": "value12"
+        }
+      },
+      {
+        "name": "value13",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value13.label",
+          "defaultValue": "value13"
+        }
+      },
+      {
+        "name": "value14",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value14.label",
+          "defaultValue": "value14"
+        }
+      },
+      {
+        "name": "value15",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value15.label",
+          "defaultValue": "value15"
+        }
+      },
+      {
+        "name": "value16",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value16.label",
+          "defaultValue": "value16"
+        }
+      },
+      {
+        "name": "value17",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value17.label",
+          "defaultValue": "value17"
+        }
+      },
+      {
+        "name": "value18",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value18.label",
+          "defaultValue": "value18"
+        }
+      },
+      {
+        "name": "value19",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value19.label",
+          "defaultValue": "value19"
+        }
+      },
+      {
+        "name": "value20",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value20.label",
+          "defaultValue": "value20"
+        }
+      },
+      {
+        "name": "value21",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value21.label",
+          "defaultValue": "value21"
+        }
+      },
+      {
+        "name": "value22",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value22.label",
+          "defaultValue": "value22"
+        }
+      },
+      {
+        "name": "value23",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value23.label",
+          "defaultValue": "value23"
+        }
+      },
+      {
+        "name": "value24",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value24.label",
+          "defaultValue": "value24"
+        }
+      },
+      {
+        "name": "value25",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value25.label",
+          "defaultValue": "value25"
+        }
+      },
+      {
+        "name": "value26",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value26.label",
+          "defaultValue": "value26"
+        }
+      },
+      {
+        "name": "value27",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value27.label",
+          "defaultValue": "value27"
+        }
+      },
+      {
+        "name": "value28",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value28.label",
+          "defaultValue": "value28"
+        }
+      },
+      {
+        "name": "value29",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value29.label",
+          "defaultValue": "value29"
+        }
+      },
+      {
+        "name": "value30",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value30.label",
+          "defaultValue": "value30"
+        }
+      },
+      {
+        "name": "value31",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value31.label",
+          "defaultValue": "value31"
+        }
+      },
+      {
+        "name": "value32",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value32.label",
+          "defaultValue": "value32"
+        }
+      },
+      {
+        "name": "value33",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value33.label",
+          "defaultValue": "value33"
+        }
+      },
+      {
+        "name": "value34",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value34.label",
+          "defaultValue": "value34"
+        }
+      },
+      {
+        "name": "value35",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value35.label",
+          "defaultValue": "value35"
+        }
+      },
+      {
+        "name": "value36",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value36.label",
+          "defaultValue": "value36"
+        }
+      },
+      {
+        "name": "value37",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value37.label",
+          "defaultValue": "value37"
+        }
+      },
+      {
+        "name": "value38",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value38.label",
+          "defaultValue": "value38"
+        }
+      },
+      {
+        "name": "value39",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value39.label",
+          "defaultValue": "value39"
+        }
+      },
+      {
+        "name": "value40",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value40.label",
+          "defaultValue": "value40"
+        }
+      },
+      {
+        "name": "value41",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value41.label",
+          "defaultValue": "value41"
+        }
+      },
+      {
+        "name": "value42",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value42.label",
+          "defaultValue": "value42"
+        }
+      },
+      {
+        "name": "value43",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value43.label",
+          "defaultValue": "value43"
+        }
+      },
+      {
+        "name": "value44",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value44.label",
+          "defaultValue": "value44"
+        }
+      },
+      {
+        "name": "value45",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value45.label",
+          "defaultValue": "value45"
+        }
+      },
+      {
+        "name": "value46",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value46.label",
+          "defaultValue": "value46"
+        }
+      },
+      {
+        "name": "value47",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value47.label",
+          "defaultValue": "value47"
+        }
+      },
+      {
+        "name": "value48",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value48.label",
+          "defaultValue": "value48"
+        }
+      },
+      {
+        "name": "value49",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value49.label",
+          "defaultValue": "value49"
+        }
+      },
+      {
+        "name": "value50",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value50.label",
+          "defaultValue": "value50"
+        }
+      },
+      {
+        "name": "value51",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value51.label",
+          "defaultValue": "value51"
+        }
+      },
+      {
+        "name": "value52",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value52.label",
+          "defaultValue": "value52"
+        }
+      },
+      {
+        "name": "value53",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value53.label",
+          "defaultValue": "value53"
+        }
+      },
+      {
+        "name": "value54",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value54.label",
+          "defaultValue": "value54"
+        }
+      },
+      {
+        "name": "value55",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value55.label",
+          "defaultValue": "value55"
+        }
+      },
+      {
+        "name": "value56",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value56.label",
+          "defaultValue": "value56"
+        }
+      },
+      {
+        "name": "value57",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value57.label",
+          "defaultValue": "value57"
+        }
+      },
+      {
+        "name": "value58",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value58.label",
+          "defaultValue": "value58"
+        }
+      },
+      {
+        "name": "value59",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value59.label",
+          "defaultValue": "value59"
+        }
+      },
+      {
+        "name": "value60",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value60.label",
+          "defaultValue": "value60"
+        }
+      },
+      {
+        "name": "value61",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value61.label",
+          "defaultValue": "value61"
+        }
+      },
+      {
+        "name": "value62",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value62.label",
+          "defaultValue": "value62"
+        }
+      },
+      {
+        "name": "value63",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value63.label",
+          "defaultValue": "value63"
+        }
+      },
+      {
+        "name": "value64",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value64.label",
+          "defaultValue": "value64"
+        }
+      },
+      {
+        "name": "value65",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value65.label",
+          "defaultValue": "value65"
+        }
+      },
+      {
+        "name": "value66",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value66.label",
+          "defaultValue": "value66"
+        }
+      },
+      {
+        "name": "value67",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value67.label",
+          "defaultValue": "value67"
+        }
+      },
+      {
+        "name": "value68",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value68.label",
+          "defaultValue": "value68"
+        }
+      },
+      {
+        "name": "value69",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value69.label",
+          "defaultValue": "value69"
+        }
+      },
+      {
+        "name": "value70",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value70.label",
+          "defaultValue": "value70"
+        }
+      },
+      {
+        "name": "value71",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value71.label",
+          "defaultValue": "value71"
+        }
+      },
+      {
+        "name": "value72",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value72.label",
+          "defaultValue": "value72"
+        }
+      },
+      {
+        "name": "value73",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value73.label",
+          "defaultValue": "value73"
+        }
+      },
+      {
+        "name": "value74",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value74.label",
+          "defaultValue": "value74"
+        }
+      },
+      {
+        "name": "value75",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value75.label",
+          "defaultValue": "value75"
+        }
+      },
+      {
+        "name": "value76",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value76.label",
+          "defaultValue": "value76"
+        }
+      },
+      {
+        "name": "value77",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value77.label",
+          "defaultValue": "value77"
+        }
+      },
+      {
+        "name": "value78",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value78.label",
+          "defaultValue": "value78"
+        }
+      },
+      {
+        "name": "value79",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value79.label",
+          "defaultValue": "value79"
+        }
+      },
+      {
+        "name": "value80",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value80.label",
+          "defaultValue": "value80"
+        }
+      },
+      {
+        "name": "value81",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value81.label",
+          "defaultValue": "value81"
+        }
+      },
+      {
+        "name": "value82",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value82.label",
+          "defaultValue": "value82"
+        }
+      },
+      {
+        "name": "value83",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value83.label",
+          "defaultValue": "value83"
+        }
+      },
+      {
+        "name": "value84",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value84.label",
+          "defaultValue": "value84"
+        }
+      },
+      {
+        "name": "value85",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value85.label",
+          "defaultValue": "value85"
+        }
+      },
+      {
+        "name": "value86",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value86.label",
+          "defaultValue": "value86"
+        }
+      },
+      {
+        "name": "value87",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value87.label",
+          "defaultValue": "value87"
+        }
+      },
+      {
+        "name": "value88",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value88.label",
+          "defaultValue": "value88"
+        }
+      },
+      {
+        "name": "value89",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value89.label",
+          "defaultValue": "value89"
+        }
+      },
+      {
+        "name": "value90",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value90.label",
+          "defaultValue": "value90"
+        }
+      },
+      {
+        "name": "value91",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value91.label",
+          "defaultValue": "value91"
+        }
+      },
+      {
+        "name": "value92",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value92.label",
+          "defaultValue": "value92"
+        }
+      },
+      {
+        "name": "value93",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value93.label",
+          "defaultValue": "value93"
+        }
+      },
+      {
+        "name": "value94",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value94.label",
+          "defaultValue": "value94"
+        }
+      },
+      {
+        "name": "value95",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value95.label",
+          "defaultValue": "value95"
+        }
+      },
+      {
+        "name": "value96",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value96.label",
+          "defaultValue": "value96"
+        }
+      },
+      {
+        "name": "value97",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value97.label",
+          "defaultValue": "value97"
+        }
+      },
+      {
+        "name": "value98",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value98.label",
+          "defaultValue": "value98"
+        }
+      },
+      {
+        "name": "value99",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value99.label",
+          "defaultValue": "value99"
+        }
+      },
+      {
+        "name": "extra",
+        "type": "string",
+        "valueEncoding": "string",
+        "component": "text",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": "poc-3",
+    "resource": "types",
+    "view": "form",
+    "viewType": "form",
+    "title": {
+      "key": "types.title",
+      "defaultValue": "types"
+    },
+    "fields": [
+      {
+        "name": "value0",
+        "type": "enum",
+        "valueEncoding": "enum-string",
+        "component": "select",
+        "required": false,
+        "nullable": true,
+        "label": {
+          "key": "types.value0.label",
+          "defaultValue": "value0"
+        },
+        "options": [
+          {
+            "value": "E0",
+            "label": {
+              "key": "enum.types.value0.E0",
+              "defaultValue": "E0"
+            }
+          },
+          {
+            "value": "E1",
+            "label": {
+              "key": "enum.types.value0.E1",
+              "defaultValue": "E1"
+            }
+          },
+          {
+            "value": "E2",
+            "label": {
+              "key": "enum.types.value0.E2",
+              "defaultValue": "E2"
+            }
+          },
+          {
+            "value": "E3",
+            "label": {
+              "key": "enum.types.value0.E3",
+              "defaultValue": "E3"
+            }
+          },
+          {
+            "value": "E4",
+            "label": {
+              "key": "enum.types.value0.E4",
+              "defaultValue": "E4"
+            }
+          },
+          {
+            "value": "E5",
+            "label": {
+              "key": "enum.types.value0.E5",
+              "defaultValue": "E5"
+            }
+          },
+          {
+            "value": "E6",
+            "label": {
+              "key": "enum.types.value0.E6",
+              "defaultValue": "E6"
+            }
+          },
+          {
+            "value": "E7",
+            "label": {
+              "key": "enum.types.value0.E7",
+              "defaultValue": "E7"
+            }
+          },
+          {
+            "value": "E8",
+            "label": {
+              "key": "enum.types.value0.E8",
+              "defaultValue": "E8"
+            }
+          },
+          {
+            "value": "E9",
+            "label": {
+              "key": "enum.types.value0.E9",
+              "defaultValue": "E9"
+            }
+          },
+          {
+            "value": "E10",
+            "label": {
+              "key": "enum.types.value0.E10",
+              "defaultValue": "E10"
+            }
+          },
+          {
+            "value": "E11",
+            "label": {
+              "key": "enum.types.value0.E11",
+              "defaultValue": "E11"
+            }
+          },
+          {
+            "value": "E12",
+            "label": {
+              "key": "enum.types.value0.E12",
+              "defaultValue": "E12"
+            }
+          },
+          {
+            "value": "E13",
+            "label": {
+              "key": "enum.types.value0.E13",
+              "defaultValue": "E13"
+            }
+          },
+          {
+            "value": "E14",
+            "label": {
+              "key": "enum.types.value0.E14",
+              "defaultValue": "E14"
+            }
+          },
+          {
+            "value": "E15",
+            "label": {
+              "key": "enum.types.value0.E15",
+              "defaultValue": "E15"
+            }
+          },
+          {
+            "value": "E16",
+            "label": {
+              "key": "enum.types.value0.E16",
+              "defaultValue": "E16"
+            }
+          },
+          {
+            "value": "E17",
+            "label": {
+              "key": "enum.types.value0.E17",
+              "defaultValue": "E17"
+            }
+          },
+          {
+            "value": "E18",
+            "label": {
+              "key": "enum.types.value0.E18",
+              "defaultValue": "E18"
+            }
+          },
+          {
+            "value": "E19",
+            "label": {
+              "key": "enum.types.value0.E19",
+              "defaultValue": "E19"
+            }
+          },
+          {
+            "value": "E20",
+            "label": {
+              "key": "enum.types.value0.E20",
+              "defaultValue": "E20"
+            }
+          },
+          {
+            "value": "E21",
+            "label": {
+              "key": "enum.types.value0.E21",
+              "defaultValue": "E21"
+            }
+          },
+          {
+            "value": "E22",
+            "label": {
+              "key": "enum.types.value0.E22",
+              "defaultValue": "E22"
+            }
+          },
+          {
+            "value": "E23",
+            "label": {
+              "key": "enum.types.value0.E23",
+              "defaultValue": "E23"
+            }
+          },
+          {
+            "value": "E24",
+            "label": {
+              "key": "enum.types.value0.E24",
+              "defaultValue": "E24"
+            }
+          },
+          {
+            "value": "E25",
+            "label": {
+              "key": "enum.types.value0.E25",
+              "defaultValue": "E25"
+            }
+          },
+          {
+            "value": "E26",
+            "label": {
+              "key": "enum.types.value0.E26",
+              "defaultValue": "E26"
+            }
+          },
+          {
+            "value": "E27",
+            "label": {
+              "key": "enum.types.value0.E27",
+              "defaultValue": "E27"
+            }
+          },
+          {
+            "value": "E28",
+            "label": {
+              "key": "enum.types.value0.E28",
+              "defaultValue": "E28"
+            }
+          },
+          {
+            "value": "E29",
+            "label": {
+              "key": "enum.types.value0.E29",
+              "defaultValue": "E29"
+            }
+          },
+          {
+            "value": "E30",
+            "label": {
+              "key": "enum.types.value0.E30",
+              "defaultValue": "E30"
+            }
+          },
+          {
+            "value": "E31",
+            "label": {
+              "key": "enum.types.value0.E31",
+              "defaultValue": "E31"
+            }
+          },
+          {
+            "value": "E32",
+            "label": {
+              "key": "enum.types.value0.E32",
+              "defaultValue": "E32"
+            }
+          },
+          {
+            "value": "E33",
+            "label": {
+              "key": "enum.types.value0.E33",
+              "defaultValue": "E33"
+            }
+          },
+          {
+            "value": "E34",
+            "label": {
+              "key": "enum.types.value0.E34",
+              "defaultValue": "E34"
+            }
+          },
+          {
+            "value": "E35",
+            "label": {
+              "key": "enum.types.value0.E35",
+              "defaultValue": "E35"
+            }
+          },
+          {
+            "value": "E36",
+            "label": {
+              "key": "enum.types.value0.E36",
+              "defaultValue": "E36"
+            }
+          },
+          {
+            "value": "E37",
+            "label": {
+              "key": "enum.types.value0.E37",
+              "defaultValue": "E37"
+            }
+          },
+          {
+            "value": "E38",
+            "label": {
+              "key": "enum.types.value0.E38",
+              "defaultValue": "E38"
+            }
+          },
+          {
+            "value": "E39",
+            "label": {
+              "key": "enum.types.value0.E39",
+              "defaultValue": "E39"
+            }
+          },
+          {
+            "value": "E40",
+            "label": {
+              "key": "enum.types.value0.E40",
+              "defaultValue": "E40"
+            }
+          },
+          {
+            "value": "E41",
+            "label": {
+              "key": "enum.types.value0.E41",
+              "defaultValue": "E41"
+            }
+          },
+          {
+            "value": "E42",
+            "label": {
+              "key": "enum.types.value0.E42",
+              "defaultValue": "E42"
+            }
+          },
+          {
+            "value": "E43",
+            "label": {
+              "key": "enum.types.value0.E43",
+              "defaultValue": "E43"
+            }
+          },
+          {
+            "value": "E44",
+            "label": {
+              "key": "enum.types.value0.E44",
+              "defaultValue": "E44"
+            }
+          },
+          {
+            "value": "E45",
+            "label": {
+              "key": "enum.types.value0.E45",
+              "defaultValue": "E45"
+            }
+          },
+          {
+            "value": "E46",
+            "label": {
+              "key": "enum.types.value0.E46",
+              "defaultValue": "E46"
+            }
+          },
+          {
+            "value": "E47",
+            "label": {
+              "key": "enum.types.value0.E47",
+              "defaultValue": "E47"
+            }
+          },
+          {
+            "value": "E48",
+            "label": {
+              "key": "enum.types.value0.E48",
+              "defaultValue": "E48"
+            }
+          },
+          {
+            "value": "E49",
+            "label": {
+              "key": "enum.types.value0.E49",
+              "defaultValue": "E49"
+            }
+          },
+          {
+            "value": "E50",
+            "label": {
+              "key": "enum.types.value0.E50",
+              "defaultValue": "E50"
+            }
+          },
+          {
+            "value": "E51",
+            "label": {
+              "key": "enum.types.value0.E51",
+              "defaultValue": "E51"
+            }
+          },
+          {
+            "value": "E52",
+            "label": {
+              "key": "enum.types.value0.E52",
+              "defaultValue": "E52"
+            }
+          },
+          {
+            "value": "E53",
+            "label": {
+              "key": "enum.types.value0.E53",
+              "defaultValue": "E53"
+            }
+          },
+          {
+            "value": "E54",
+            "label": {
+              "key": "enum.types.value0.E54",
+              "defaultValue": "E54"
+            }
+          },
+          {
+            "value": "E55",
+            "label": {
+              "key": "enum.types.value0.E55",
+              "defaultValue": "E55"
+            }
+          },
+          {
+            "value": "E56",
+            "label": {
+              "key": "enum.types.value0.E56",
+              "defaultValue": "E56"
+            }
+          },
+          {
+            "value": "E57",
+            "label": {
+              "key": "enum.types.value0.E57",
+              "defaultValue": "E57"
+            }
+          },
+          {
+            "value": "E58",
+            "label": {
+              "key": "enum.types.value0.E58",
+              "defaultValue": "E58"
+            }
+          },
+          {
+            "value": "E59",
+            "label": {
+              "key": "enum.types.value0.E59",
+              "defaultValue": "E59"
+            }
+          },
+          {
+            "value": "E60",
+            "label": {
+              "key": "enum.types.value0.E60",
+              "defaultValue": "E60"
+            }
+          },
+          {
+            "value": "E61",
+            "label": {
+              "key": "enum.types.value0.E61",
+              "defaultValue": "E61"
+            }
+          },
+          {
+            "value": "E62",
+            "label": {
+              "key": "enum.types.value0.E62",
+              "defaultValue": "E62"
+            }
+          },
+          {
+            "value": "E63",
+            "label": {
+              "key": "enum.types.value0.E63",
+              "defaultValue": "E63"
+            }
+          },
+          {
+            "value": "E64",
+            "label": {
+              "key": "enum.types.value0.E64",
+              "defaultValue": "E64"
+            }
+          },
+          {
+            "value": "E65",
+            "label": {
+              "key": "enum.types.value0.E65",
+              "defaultValue": "E65"
+            }
+          },
+          {
+            "value": "E66",
+            "label": {
+              "key": "enum.types.value0.E66",
+              "defaultValue": "E66"
+            }
+          },
+          {
+            "value": "E67",
+            "label": {
+              "key": "enum.types.value0.E67",
+              "defaultValue": "E67"
+            }
+          },
+          {
+            "value": "E68",
+            "label": {
+              "key": "enum.types.value0.E68",
+              "defaultValue": "E68"
+            }
+          },
+          {
+            "value": "E69",
+            "label": {
+              "key": "enum.types.value0.E69",
+              "defaultValue": "E69"
+            }
+          },
+          {
+            "value": "E70",
+            "label": {
+              "key": "enum.types.value0.E70",
+              "defaultValue": "E70"
+            }
+          },
+          {
+            "value": "E71",
+            "label": {
+              "key": "enum.types.value0.E71",
+              "defaultValue": "E71"
+            }
+          },
+          {
+            "value": "E72",
+            "label": {
+              "key": "enum.types.value0.E72",
+              "defaultValue": "E72"
+            }
+          },
+          {
+            "value": "E73",
+            "label": {
+              "key": "enum.types.value0.E73",
+              "defaultValue": "E73"
+            }
+          },
+          {
+            "value": "E74",
+            "label": {
+              "key": "enum.types.value0.E74",
+              "defaultValue": "E74"
+            }
+          },
+          {
+            "value": "E75",
+            "label": {
+              "key": "enum.types.value0.E75",
+              "defaultValue": "E75"
+            }
+          },
+          {
+            "value": "E76",
+            "label": {
+              "key": "enum.types.value0.E76",
+              "defaultValue": "E76"
+            }
+          },
+          {
+            "value": "E77",
+            "label": {
+              "key": "enum.types.value0.E77",
+              "defaultValue": "E77"
+            }
+          },
+          {
+            "value": "E78",
+            "label": {
+              "key": "enum.types.value0.E78",
+              "defaultValue": "E78"
+            }
+          },
+          {
+            "value": "E79",
+            "label": {
+              "key": "enum.types.value0.E79",
+              "defaultValue": "E79"
+            }
+          },
+          {
+            "value": "E80",
+            "label": {
+              "key": "enum.types.value0.E80",
+              "defaultValue": "E80"
+            }
+          },
+          {
+            "value": "E81",
+            "label": {
+              "key": "enum.types.value0.E81",
+              "defaultValue": "E81"
+            }
+          },
+          {
+            "value": "E82",
+            "label": {
+              "key": "enum.types.value0.E82",
+              "defaultValue": "E82"
+            }
+          },
+          {
+            "value": "E83",
+            "label": {
+              "key": "enum.types.value0.E83",
+              "defaultValue": "E83"
+            }
+          },
+          {
+            "value": "E84",
+            "label": {
+              "key": "enum.types.value0.E84",
+              "defaultValue": "E84"
+            }
+          },
+          {
+            "value": "E85",
+            "label": {
+              "key": "enum.types.value0.E85",
+              "defaultValue": "E85"
+            }
+          },
+          {
+            "value": "E86",
+            "label": {
+              "key": "enum.types.value0.E86",
+              "defaultValue": "E86"
+            }
+          },
+          {
+            "value": "E87",
+            "label": {
+              "key": "enum.types.value0.E87",
+              "defaultValue": "E87"
+            }
+          },
+          {
+            "value": "E88",
+            "label": {
+              "key": "enum.types.value0.E88",
+              "defaultValue": "E88"
+            }
+          },
+          {
+            "value": "E89",
+            "label": {
+              "key": "enum.types.value0.E89",
+              "defaultValue": "E89"
+            }
+          },
+          {
+            "value": "E90",
+            "label": {
+              "key": "enum.types.value0.E90",
+              "defaultValue": "E90"
+            }
+          },
+          {
+            "value": "E91",
+            "label": {
+              "key": "enum.types.value0.E91",
+              "defaultValue": "E91"
+            }
+          },
+          {
+            "value": "E92",
+            "label": {
+              "key": "enum.types.value0.E92",
+              "defaultValue": "E92"
+            }
+          },
+          {
+            "value": "E93",
+            "label": {
+              "key": "enum.types.value0.E93",
+              "defaultValue": "E93"
+            }
+          },
+          {
+            "value": "E94",
+            "label": {
+              "key": "enum.types.value0.E94",
+              "defaultValue": "E94"
+            }
+          },
+          {
+            "value": "E95",
+            "label": {
+              "key": "enum.types.value0.E95",
+              "defaultValue": "E95"
+            }
+          },
+          {
+            "value": "E96",
+            "label": {
+              "key": "enum.types.value0.E96",
+              "defaultValue": "E96"
+            }
+          },
+          {
+            "value": "E97",
+            "label": {
+              "key": "enum.types.value0.E97",
+              "defaultValue": "E97"
+            }
+          },
+          {
+            "value": "E98",
+            "label": {
+              "key": "enum.types.value0.E98",
+              "defaultValue": "E98"
+            }
+          },
+          {
+            "value": "E99",
+            "label": {
+              "key": "enum.types.value0.E99",
+              "defaultValue": "E99"
+            }
+          },
+          {
+            "value": "EXTRA",
+            "label": {
+              "key": "extra",
+              "defaultValue": "Extra"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

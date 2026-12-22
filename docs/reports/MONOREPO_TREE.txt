@@ -1,0 +1,370 @@
+genesis-ui/
+├── .github/
+│   └── workflows/
+│       └── quality.yml
+├── .vscode/
+│   └── settings.json
+├── contracts/
+│   ├── poc-1/
+│   │   ├── fixtures/
+│   │   │   ├── minimal-form.json
+│   │   │   └── versions.csv
+│   │   └── metadata.schema.json
+│   ├── poc-2/
+│   │   ├── fixtures/
+│   │   │   ├── all-types.json
+│   │   │   ├── catalog.json
+│   │   │   ├── customer.json
+│   │   │   ├── invalid-metadata.json
+│   │   │   ├── maximum-fields.json
+│   │   │   ├── maximum-options.json
+│   │   │   └── not-found.json
+│   │   ├── catalog.schema.json
+│   │   ├── metadata.schema.json
+│   │   ├── openapi.json
+│   │   └── problem.schema.json
+│   └── poc-3/
+│       ├── fixtures/
+│       │   ├── all-types.json
+│       │   ├── catalog.json
+│       │   ├── customer.json
+│       │   ├── invalid-metadata.json
+│       │   ├── maximum-fields.json
+│       │   ├── maximum-options.json
+│       │   ├── not-empty.json
+│       │   └── not-found.json
+│       ├── catalog.schema.json
+│       ├── metadata.schema.json
+│       ├── openapi.json
+│       └── problem.schema.json
+├── docs/
+│   ├── adr/
+│   │   ├── ADR-001.md
+│   │   ├── ADR-002.md
+│   │   ├── ADR-003.md
+│   │   ├── ADR-004.md
+│   │   ├── ADR-005.md
+│   │   ├── ADR-006.md
+│   │   ├── ADR-007.md
+│   │   ├── ADR-008.md
+│   │   ├── ADR-009.md
+│   │   ├── ADR-010.md
+│   │   ├── ADR-011.md
+│   │   ├── ADR-012.md
+│   │   ├── ADR-013.md
+│   │   ├── ADR-014.md
+│   │   ├── ADR-015.md
+│   │   ├── ADR-016.md
+│   │   ├── ADR-017.md
+│   │   ├── ADR-018.md
+│   │   ├── ADR-019.md
+│   │   ├── ADR-020.md
+│   │   ├── ADR-021.md
+│   │   ├── ADR-022.md
+│   │   ├── ADR-023.md
+│   │   ├── ADR-024.md
+│   │   ├── ADR-025.md
+│   │   ├── ADR-026.md
+│   │   ├── ADR-027.md
+│   │   ├── ADR-028.md
+│   │   ├── ADR-029.md
+│   │   ├── ADR-030.md
+│   │   ├── ADR-031.md
+│   │   ├── ADR-TEMPLATE.md
+│   │   └── README.md
+│   ├── architecture/
+│   │   ├── contracts/
+│   │   │   ├── README.md
+│   │   │   └── customer-form.example.json
+│   │   ├── modules/
+│   │   │   └── README.md
+│   │   ├── ARCHITECTURE.md
+│   │   ├── OPEN_DECISIONS.md
+│   │   ├── REQUIREMENTS.md
+│   │   ├── ROADMAP.md
+│   │   └── VISION.md
+│   ├── guides/
+│   │   ├── ACCESSIBILITY_GUIDELINES.md
+│   │   ├── DEVELOPMENT_GUIDELINES.md
+│   │   ├── FOUNDATION.md
+│   │   ├── GOVERNANCE.md
+│   │   ├── METADATA_ENGINE.md
+│   │   ├── MONOREPO.md
+│   │   ├── OBSERVABILITY.md
+│   │   ├── POC_CONTRACT.md
+│   │   ├── REST_CONTRACT.md
+│   │   ├── SECURITY_GUIDELINES.md
+│   │   ├── TESTING_STRATEGY.md
+│   │   └── VISUAL_POC.md
+│   ├── reports/
+│   │   ├── FOUNDATION_RESULTS.md
+│   │   ├── I18N_REVIEW_RESULTS.md
+│   │   ├── METADATA_RESULTS.md
+│   │   ├── MONOREPO_RESTRUCTURE_RESULTS.md
+│   │   ├── MONOREPO_TREE.txt
+│   │   ├── NAME_AVAILABILITY.md
+│   │   ├── REST_RESULTS.md
+│   │   └── VISUAL_RESULTS.md
+│   └── screenshots/
+│       ├── antd-mobile.png
+│       ├── antd.png
+│       ├── native-mobile.png
+│       └── native.png
+├── examples/
+│   ├── rest-demo/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   └── java/
+│   │   │   │       └── local/
+│   │   │   │           └── genesis/
+│   │   │   │               └── demo/
+│   │   │   │                   └── DemoApplication.java
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── demo/
+│   │   │                       └── DemoTest.java
+│   │   └── pom.xml
+│   ├── toolchain-check/
+│   │   ├── package.json
+│   │   ├── toolchain.test.tsx
+│   │   └── tsconfig.json
+│   └── visual-demo/
+│       ├── src/
+│       │   ├── app.tsx
+│       │   ├── currency-control.tsx
+│       │   ├── dictionaries.ts
+│       │   ├── main.tsx
+│       │   └── style.css
+│       ├── test/
+│       │   ├── app.test.tsx
+│       │   └── main.test.tsx
+│       ├── index.html
+│       ├── package.json
+│       ├── tsconfig.json
+│       └── vite.config.ts
+├── java/
+│   ├── .mvn/
+│   │   └── wrapper/
+│   │       └── maven-wrapper.properties
+│   ├── contract/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   └── java/
+│   │   │   │       └── local/
+│   │   │   │           └── genesis/
+│   │   │   │               └── contract/
+│   │   │   │                   └── SchemaGenerator.java
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── contract/
+│   │   │                       ├── ArchitectureTest.java
+│   │   │                       └── SchemaGeneratorTest.java
+│   │   └── pom.xml
+│   ├── core/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   └── java/
+│   │   │   │       └── local/
+│   │   │   │           └── genesis/
+│   │   │   │               └── core/
+│   │   │   │                   ├── metadata/
+│   │   │   │                   │   ├── MetadataConfigurator.java
+│   │   │   │                   │   ├── MetadataContributor.java
+│   │   │   │                   │   ├── MetadataInstrumentation.java
+│   │   │   │                   │   ├── MetadataObserver.java
+│   │   │   │                   │   ├── MetadataPipeline.java
+│   │   │   │                   │   ├── PropertyIntrospector.java
+│   │   │   │                   │   ├── PropertyMetadata.java
+│   │   │   │                   │   ├── ResourceMetadata.java
+│   │   │   │                   │   ├── ResourceRegistry.java
+│   │   │   │                   │   ├── TypeInference.java
+│   │   │   │                   │   ├── UiResource.java
+│   │   │   │                   │   └── ValueType.java
+│   │   │   │                   └── ContractCompatibility.java
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── core/
+│   │   │                       ├── metadata/
+│   │   │                       │   ├── IgnoredBean.java
+│   │   │                       │   ├── IgnoredBeanBeanInfo.java
+│   │   │                       │   ├── MetadataCacheMeasurementTest.java
+│   │   │                       │   ├── MetadataInstrumentationTest.java
+│   │   │                       │   ├── MetadataModelTest.java
+│   │   │                       │   ├── MetadataUsageTest.java
+│   │   │                       │   ├── OpenTelemetryCompatibilityTest.java
+│   │   │                       │   ├── PropertyIntrospectorTest.java
+│   │   │                       │   ├── ResourceRegistryTest.java
+│   │   │                       │   └── TypeInferenceTest.java
+│   │   │                       ├── ArchitectureTest.java
+│   │   │                       └── ContractCompatibilityTest.java
+│   │   └── pom.xml
+│   ├── jakarta-validation/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   └── java/
+│   │   │   │       └── local/
+│   │   │   │           └── genesis/
+│   │   │   │               └── validation/
+│   │   │   │                   └── JakartaValidationContributor.java
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── validation/
+│   │   │                       ├── ArchitectureTest.java
+│   │   │                       └── JakartaValidationContributorTest.java
+│   │   └── pom.xml
+│   ├── json/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   └── java/
+│   │   │   │       └── local/
+│   │   │   │           └── genesis/
+│   │   │   │               └── json/
+│   │   │   │                   ├── ContractViolationException.java
+│   │   │   │                   └── MetadataJsonCodec.java
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── json/
+│   │   │                       ├── ArchitectureTest.java
+│   │   │                       └── MetadataJsonCodecTest.java
+│   │   └── pom.xml
+│   ├── spring-boot-autoconfigure/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/
+│   │   │   │   │   └── local/
+│   │   │   │   │       └── genesis/
+│   │   │   │   │           └── boot/
+│   │   │   │   │               ├── ContextualMetadataConfigurator.java
+│   │   │   │   │               ├── GenesisUiAutoConfiguration.java
+│   │   │   │   │               ├── GenesisUiProperties.java
+│   │   │   │   │               ├── MetadataAccessException.java
+│   │   │   │   │               ├── MetadataAccessPolicy.java
+│   │   │   │   │               ├── MetadataContextSource.java
+│   │   │   │   │               ├── MetadataController.java
+│   │   │   │   │               ├── MetadataEndpointService.java
+│   │   │   │   │               ├── MetadataErrorHandler.java
+│   │   │   │   │               ├── OpenTelemetryMetadataObserver.java
+│   │   │   │   │               └── ResourceRegistration.java
+│   │   │   │   └── resources/
+│   │   │   │       └── META-INF/
+│   │   │   │           └── spring/
+│   │   │   │               └── org.springframework.boot.autoconfigure.AutoConfiguration.imports
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── boot/
+│   │   │                       ├── ArchitectureTest.java
+│   │   │                       ├── AutoConfigurationTest.java
+│   │   │                       ├── MetadataEndpointTest.java
+│   │   │                       └── TelemetryTest.java
+│   │   └── pom.xml
+│   ├── spring-boot-starter/
+│   │   ├── src/
+│   │   │   └── test/
+│   │   │       └── java/
+│   │   │           └── local/
+│   │   │               └── genesis/
+│   │   │                   └── starter/
+│   │   │                       └── StarterTest.java
+│   │   └── pom.xml
+│   ├── mvnw
+│   ├── mvnw.cmd
+│   └── pom.xml
+├── tests/
+│   └── e2e/
+│       └── visual.spec.ts
+├── tools/
+│   ├── quality/
+│   │   ├── mutation-reports.gate.ts
+│   │   ├── prepare-node-paths.sh
+│   │   ├── test-node-paths.py
+│   │   ├── verify-gates.py
+│   │   └── verify.sh
+│   └── security/
+│       ├── test/
+│       │   └── java-audit.test.ts
+│       └── java-audit.mjs
+├── typescript/
+│   ├── packages/
+│   │   ├── antd/
+│   │   │   ├── src/
+│   │   │   │   ├── accessible-listbox.ts
+│   │   │   │   └── index.tsx
+│   │   │   ├── test/
+│   │   │   │   └── listbox.test.ts
+│   │   │   ├── package.json
+│   │   │   └── tsconfig.json
+│   │   ├── contract/
+│   │   │   ├── src/
+│   │   │   │   └── metadata-decoder.ts
+│   │   │   ├── test/
+│   │   │   │   ├── contracts.test.ts
+│   │   │   │   └── metadata-decoder.test.ts
+│   │   │   ├── package.json
+│   │   │   └── tsconfig.json
+│   │   ├── core/
+│   │   │   ├── src/
+│   │   │   │   ├── component-registry.ts
+│   │   │   │   ├── contract-compatibility.ts
+│   │   │   │   ├── form-store.ts
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── metadata-client.ts
+│   │   │   │   ├── own-value.ts
+│   │   │   │   ├── translation.ts
+│   │   │   │   └── ui-instrumentation.ts
+│   │   │   ├── test/
+│   │   │   │   ├── contract-compatibility.test.ts
+│   │   │   │   ├── form-core.test.ts
+│   │   │   │   └── metadata-client.test.ts
+│   │   │   ├── package.json
+│   │   │   └── tsconfig.json
+│   │   ├── native/
+│   │   │   ├── src/
+│   │   │   │   └── index.tsx
+│   │   │   ├── test/
+│   │   │   │   └── controls.test.tsx
+│   │   │   ├── package.json
+│   │   │   └── tsconfig.json
+│   │   └── react/
+│   │       ├── src/
+│   │       │   ├── dynamic-form.tsx
+│   │       │   ├── index.ts
+│   │       │   └── use-metadata.ts
+│   │       ├── test/
+│   │       │   ├── dynamic-form.test.tsx
+│   │       │   └── use-metadata.test.tsx
+│   │       ├── package.json
+│   │       └── tsconfig.json
+│   ├── tests/
+│   │   └── setup-dom.ts
+│   ├── .dependency-cruiser.cjs
+│   ├── .npmrc
+│   ├── eslint.config.mjs
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── playwright.config.ts
+│   ├── stryker.config.json
+│   ├── tsconfig.architecture.json
+│   ├── tsconfig.json
+│   ├── vitest.config.ts
+│   └── vitest.mutation.config.ts
+├── .gitignore
+├── .nvmrc
+├── AGENTS.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── image.png
+└── package.json

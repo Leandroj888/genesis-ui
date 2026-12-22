@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "poc-3",
+  "resource": "types",
+  "view": "form",
+  "viewType": "form",
+  "title": {
+    "key": "types.title",
+    "defaultValue": "types"
+  },
+  "fields": [
+    {
+      "name": "value0",
+      "type": "string",
+      "valueEncoding": "string",
+      "component": "text",
+      "required": false,
+      "nullable": true,
+      "label": {
+        "key": "types.value0.label",
+        "defaultValue": "value0"
+      }
+    },
+    {
+      "name": "value1",
+      "type": "boolean",
+      "valueEncoding": "boolean",
+      "component": "boolean",
+      "required": false,
+      "nullable": false,
+      "label": {
+        "key": "types.value1.label",
+        "defaultValue": "value1"
+      }
+    },
+    {
+      "name": "value2",
+      "type": "integer",
+      "valueEncoding": "integer-string",
+      "component": "number",
+      "required": false,
+      "nullable": true,
+      "label": {
+        "key": "types.value2.label",
+        "defaultValue": "value2"
+      }
+    },
+    {
+      "name": "value3",
+      "type": "decimal",
+      "valueEncoding": "decimal-string",
+      "component": "number",
+      "required": false,
+      "nullable": false,
+      "label": {
+        "key": "types.value3.label",
+        "defaultValue": "value3"
+      }
+    },
+    {
+      "name": "value4",
+      "type": "date",
+      "valueEncoding": "iso-date",
+      "component": "date",
+      "required": false,
+      "nullable": true,
+      "label": {
+        "key": "types.value4.label",
+        "defaultValue": "value4"
+      }
+    },
+    {
+      "name": "value5",
+      "type": "time",
+      "valueEncoding": "iso-time",
+      "component": "time",
+      "required": false,
+      "nullable": false,
+      "label": {
+        "key": "types.value5.label",
+        "defaultValue": "value5"
+      }
+    },
+    {
+      "name": "value6",
+      "type": "datetime",
+      "valueEncoding": "iso-datetime",
+      "component": "datetime",
+      "required": false,
+      "nullable": true,
+      "label": {
+        "key": "types.value6.label",
+        "defaultValue": "value6"
+      }
+    },
+    {
+      "name": "value7",
+      "type": "enum",
+      "valueEncoding": "enum-string",
+      "component": "select",
+      "required": false,
+      "nullable": false,
+      "label": {
+        "key": "types.value7.label",
+        "defaultValue": "value7"
+      },
+      "options": [
+        {
+          "value": "ACTIVE",
+          "label": {
+            "key": "enum.types.value7.ACTIVE",
+            "defaultValue": "ACTIVE"
+          }
+        }
+      ]
+    }
+  ]
+}

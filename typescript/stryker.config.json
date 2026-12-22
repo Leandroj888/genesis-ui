@@ -1,0 +1,44 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "mutate": [
+    "typescript/packages/*/src/**/*.{ts,tsx}",
+    "examples/visual-demo/src/**/*.{ts,tsx}"
+  ],
+  "testRunner": "vitest",
+  "coverageAnalysis": "perTest",
+  "reporters": [
+    "clear-text",
+    "html",
+    "json"
+  ],
+  "thresholds": {
+    "high": 100,
+    "low": 100,
+    "break": 100
+  },
+  "concurrency": 2,
+  "disableTypeChecks": false,
+  "clearTextReporter": {
+    "reportTests": false,
+    "logTests": false
+  },
+  "ignorePatterns": [
+    "**",
+    "!typescript/**",
+    "typescript/node_modules",
+    "typescript/node_modules/**",
+    "typescript/coverage/**",
+    "typescript/packages/*/dist/**",
+    "typescript/reports/**",
+    "typescript/.stryker-tmp/**",
+    "!tests/**",
+    "!contracts/**",
+    "!examples/toolchain-check/**",
+    "!examples/visual-demo/**",
+    "!tools/**",
+    "!package.json"
+  ],
+  "vitest": {
+    "configFile": "typescript/vitest.config.ts"
+  }
+}

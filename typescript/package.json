@@ -1,0 +1,72 @@
+{
+  "name": "genesis-foundation",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "../examples/toolchain-check",
+    "../examples/visual-demo"
+  ],
+  "engines": {
+    "node": ">=24.19.0 <25",
+    "npm": ">=11.17.0 <12"
+  },
+  "packageManager": "npm@11.17.0",
+  "scripts": {
+    "build": "tsc -b && tsc -p ../examples/toolchain-check/tsconfig.json && tsc -p ../examples/visual-demo/tsconfig.json && npm run build --workspace @genesis-local/visual-demo",
+    "test": "cd .. && node typescript/node_modules/vitest/vitest.mjs run --config typescript/vitest.config.ts --coverage",
+    "mutation": "cd .. && node typescript/node_modules/@stryker-mutator/core/bin/stryker.js run typescript/stryker.config.json",
+    "lint": "cd .. && node typescript/node_modules/eslint/bin/eslint.js . --config typescript/eslint.config.mjs --max-warnings=0",
+    "architecture": "depcruise packages/*/src ../examples/visual-demo/src --config .dependency-cruiser.cjs",
+    "contracts": "cd .. && node typescript/node_modules/vitest/vitest.mjs run --config typescript/vitest.config.ts typescript/packages/contract/test/contracts.test.ts typescript/packages/contract/test/metadata-decoder.test.ts",
+    "verify": "npm run lint && npm run architecture && npm run build && npm test && npm run mutation && npm run audit && npm run dependencies",
+    "audit": "npm audit --audit-level=moderate",
+    "dependencies": "npm ls --all --json > dependency-tree.json",
+    "verify:reports": "cd .. && node typescript/node_modules/vitest/vitest.mjs run --config typescript/vitest.mutation.config.ts",
+    "e2e": "cd .. && node typescript/node_modules/@playwright/test/cli.js test --config typescript/playwright.config.ts",
+    "prepare:paths": "sh ../tools/quality/prepare-node-paths.sh",
+    "prebuild": "npm run prepare:paths",
+    "pretest": "npm run prepare:paths",
+    "premutation": "npm run prepare:paths",
+    "prelint": "npm run prepare:paths",
+    "prearchitecture": "npm run prepare:paths",
+    "precontracts": "npm run prepare:paths",
+    "preverify:reports": "npm run prepare:paths",
+    "pree2e": "npm run prepare:paths"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "10.2.0",
+    "@stryker-mutator/vitest-runner": "10.2.0",
+    "@types/node": "24.10.1",
+    "@types/react": "18.3.33",
+    "@types/react-dom": "18.3.7",
+    "@vitest/coverage-istanbul": "5.1.2",
+    "ajv": "8.20.0",
+    "dependency-cruiser": "18.9.1",
+    "eslint": "10.17.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2",
+    "antd": "4.24.16",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@playwright/test": "1.66.1",
+    "@axe-core/playwright": "4.14.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/user-event": "14.6.15",
+    "jsdom": "31.3.0",
+    "vite": "8.4.5"
+  },
+  "overrides": {
+    "@stryker-mutator/core": {
+      "minimatch": "11.0.18",
+      "typed-rest-client": {
+        "qs": "6.17.2"
+      }
+    },
+    "rc-tree": "5.13.1",
+    "rc-select": "14.16.8"
+  }
+}

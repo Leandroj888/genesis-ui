@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "poc-3",
+  "resource": "customer",
+  "view": "form",
+  "viewType": "form",
+  "title": {
+    "key": "customer.title",
+    "defaultValue": "customer"
+  },
+  "fields": [
+    {
+      "name": "creditLimit",
+      "type": "decimal",
+      "valueEncoding": "decimal-string",
+      "component": "currency",
+      "nullable": true,
+      "required": false,
+      "label": {
+        "key": "customer.creditLimit.label",
+        "defaultValue": "creditLimit"
+      }
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "valueEncoding": "string",
+      "component": "text",
+      "nullable": false,
+      "required": true,
+      "label": {
+        "key": "customer.name.label",
+        "defaultValue": "name"
+      },
+      "validation": {
+        "kind": "not-empty"
+      }
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "valueEncoding": "enum-string",
+      "component": "select",
+      "nullable": true,
+      "required": false,
+      "label": {
+        "key": "customer.status.label",
+        "defaultValue": "status"
+      },
+      "options": [
+        {
+          "value": "ACTIVE",
+          "label": {
+            "key": "enum.customer.status.ACTIVE",
+            "defaultValue": "ACTIVE"
+          }
+        },
+        {
+          "value": "INACTIVE",
+          "label": {
+            "key": "enum.customer.status.INACTIVE",
+            "defaultValue": "INACTIVE"
+          }
+        }
+      ]
+    }
+  ]
+}

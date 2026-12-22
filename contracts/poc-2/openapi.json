@@ -1,0 +1,396 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Genesis UI — API experimental",
+    "version": "poc-2",
+    "description": "API v1 experimental. Autenticação integrada pela aplicação consumidora; nenhum mecanismo proprietário. Apenas metadados, sem dados ou CRUD."
+  },
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "paths": {
+    "/api/ui/v1/resources": {
+      "get": {
+        "operationId": "listResources",
+        "description": "Requer Authentication confiável do servidor e política explícita de autorização. A aplicação consumidora documenta seu mecanismo de autenticação. Falhas anteriores ao controller seguem a cadeia de segurança da aplicação.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Metadados autorizados; somente form na PoC.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "const": "no-store, private"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./catalog.schema.json"
+                },
+                "example": {
+                  "schemaVersion": "poc-2",
+                  "resources": [
+                    "customer"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Unauthorized",
+                  "status": 401,
+                  "code": "metadata.unauthorized"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Not Found",
+                  "status": 404,
+                  "code": "metadata.not-found"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Internal Server Error",
+                  "status": 500,
+                  "code": "metadata.unavailable"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ui/v1/resources/{resource}": {
+      "get": {
+        "operationId": "getResource",
+        "description": "Requer Authentication confiável do servidor e política explícita de autorização. A aplicação consumidora documenta seu mecanismo de autenticação. Falhas anteriores ao controller seguem a cadeia de segurança da aplicação.",
+        "parameters": [
+          {
+            "name": "resource",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Metadados autorizados; somente form na PoC.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "const": "no-store, private"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./metadata.schema.json"
+                },
+                "example": {
+                  "schemaVersion": "poc-2",
+                  "resource": "customer",
+                  "view": "form",
+                  "viewType": "form",
+                  "title": {
+                    "key": "customer.title",
+                    "defaultValue": "customer"
+                  },
+                  "fields": [
+                    {
+                      "name": "creditLimit",
+                      "type": "decimal",
+                      "valueEncoding": "decimal-string",
+                      "component": "currency",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.creditLimit.label",
+                        "defaultValue": "creditLimit"
+                      }
+                    },
+                    {
+                      "name": "name",
+                      "type": "string",
+                      "valueEncoding": "string",
+                      "component": "text",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.name.label",
+                        "defaultValue": "name"
+                      }
+                    },
+                    {
+                      "name": "status",
+                      "type": "enum",
+                      "valueEncoding": "enum-string",
+                      "component": "select",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.status.label",
+                        "defaultValue": "status"
+                      },
+                      "options": [
+                        {
+                          "value": "ACTIVE",
+                          "label": {
+                            "key": "enum.customer.status.ACTIVE",
+                            "defaultValue": "ACTIVE"
+                          }
+                        },
+                        {
+                          "value": "INACTIVE",
+                          "label": {
+                            "key": "enum.customer.status.INACTIVE",
+                            "defaultValue": "INACTIVE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Unauthorized",
+                  "status": 401,
+                  "code": "metadata.unauthorized"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Not Found",
+                  "status": 404,
+                  "code": "metadata.not-found"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Internal Server Error",
+                  "status": 500,
+                  "code": "metadata.unavailable"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ui/v1/resources/{resource}/views/{view}": {
+      "get": {
+        "operationId": "getResourceView",
+        "description": "Requer Authentication confiável do servidor e política explícita de autorização. A aplicação consumidora documenta seu mecanismo de autenticação. Falhas anteriores ao controller seguem a cadeia de segurança da aplicação.",
+        "parameters": [
+          {
+            "name": "resource",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+            }
+          },
+          {
+            "name": "view",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Metadados autorizados; somente form na PoC.",
+            "headers": {
+              "Cache-Control": {
+                "schema": {
+                  "const": "no-store, private"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./metadata.schema.json"
+                },
+                "example": {
+                  "schemaVersion": "poc-2",
+                  "resource": "customer",
+                  "view": "form",
+                  "viewType": "form",
+                  "title": {
+                    "key": "customer.title",
+                    "defaultValue": "customer"
+                  },
+                  "fields": [
+                    {
+                      "name": "creditLimit",
+                      "type": "decimal",
+                      "valueEncoding": "decimal-string",
+                      "component": "currency",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.creditLimit.label",
+                        "defaultValue": "creditLimit"
+                      }
+                    },
+                    {
+                      "name": "name",
+                      "type": "string",
+                      "valueEncoding": "string",
+                      "component": "text",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.name.label",
+                        "defaultValue": "name"
+                      }
+                    },
+                    {
+                      "name": "status",
+                      "type": "enum",
+                      "valueEncoding": "enum-string",
+                      "component": "select",
+                      "nullable": true,
+                      "required": false,
+                      "label": {
+                        "key": "customer.status.label",
+                        "defaultValue": "status"
+                      },
+                      "options": [
+                        {
+                          "value": "ACTIVE",
+                          "label": {
+                            "key": "enum.customer.status.ACTIVE",
+                            "defaultValue": "ACTIVE"
+                          }
+                        },
+                        {
+                          "value": "INACTIVE",
+                          "label": {
+                            "key": "enum.customer.status.INACTIVE",
+                            "defaultValue": "INACTIVE"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Unauthorized",
+                  "status": 401,
+                  "code": "metadata.unauthorized"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Not Found",
+                  "status": 404,
+                  "code": "metadata.not-found"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./problem.schema.json"
+                },
+                "example": {
+                  "type": "about:blank",
+                  "title": "Internal Server Error",
+                  "status": 500,
+                  "code": "metadata.unavailable"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

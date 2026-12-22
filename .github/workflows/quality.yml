@@ -1,0 +1,27 @@
+name: Qualidade
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm install --global npm@11.17.0
+      - run: npm run setup
+      - run: npm --prefix typescript exec -- playwright install --with-deps chromium
+      - run: npm run quality
+      - run: npm run prove:gates

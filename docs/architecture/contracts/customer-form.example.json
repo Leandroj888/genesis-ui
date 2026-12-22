@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "resource": "customer",
+  "view": "registration",
+  "viewType": "form",
+  "title": {"key": "customer.title", "defaultValue": "Customer"},
+  "fields": [
+    {"name": "name", "type": "string", "component": "text", "label": {"key": "customer.name.label", "defaultValue": "Name"}, "required": true},
+    {"name": "status", "type": "string", "component": "select", "label": {"key": "customer.status.label", "defaultValue": "Status"}, "options": [
+      {"value": "ACTIVE", "label": {"key": "enum.CustomerStatus.ACTIVE", "defaultValue": "Active"}},
+      {"value": "INACTIVE", "label": {"key": "enum.CustomerStatus.INACTIVE", "defaultValue": "Inactive"}}
+    ]},
+    {"name": "creditLimit", "type": "decimal", "component": "currency", "label": {"key": "customer.creditLimit.label", "defaultValue": "Credit limit"}, "properties": {"currency": "BRL", "precision": 2}}
+  ]
+}

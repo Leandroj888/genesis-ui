@@ -1,0 +1,29 @@
+{
+  "extends": "./packages/core/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@genesis-local/core": [
+        "packages/core/src/index.ts"
+      ],
+      "@genesis-local/react": [
+        "packages/react/src/index.ts"
+      ],
+      "@genesis-local/native": [
+        "packages/native/src/index.tsx"
+      ],
+      "@genesis-local/antd": [
+        "packages/antd/src/index.tsx"
+      ],
+      "@genesis-local/contract": [
+        "packages/contract/src/metadata-decoder.ts"
+      ]
+    },
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/src/**/*.tsx",
+    "../examples/visual-demo/src/**/*.tsx"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "type",
+    "title",
+    "status",
+    "code"
+  ],
+  "properties": {
+    "type": {
+      "const": "about:blank"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "integer",
+      "enum": [
+        401,
+        404,
+        500
+      ]
+    },
+    "code": {
+      "enum": [
+        "metadata.unauthorized",
+        "metadata.not-found",
+        "metadata.unavailable"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

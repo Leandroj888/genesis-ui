@@ -1,0 +1,6 @@
+{
+  "schemaVersion": "poc-3",
+  "resources": [
+    "customer"
+  ]
+}

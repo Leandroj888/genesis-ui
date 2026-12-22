@@ -1,0 +1,19 @@
+{
+  "name": "@genesis-local/visual-demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@genesis-local/core": "0.0.0",
+    "@genesis-local/contract": "0.0.0",
+    "@genesis-local/react": "0.0.0",
+    "@genesis-local/native": "0.0.0",
+    "@genesis-local/antd": "0.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
+  }
+}

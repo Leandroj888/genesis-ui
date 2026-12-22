@@ -1,0 +1,12 @@
+{
+  "name": "@genesis-local/native",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./dist/index.js",
+  "peerDependencies": {
+    "@genesis-local/core": "0.0.0",
+    "@genesis-local/react": "0.0.0",
+    "react": "18.3.1"
+  }
+}
